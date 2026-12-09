@@ -1,0 +1,60 @@
+# Corner Clock
+# Build and release artifacts
+/dist/
+/build/
+/out/
+/release/
+/releases/
+
+# Generated installation packages
+*.zip
+*.rpm
+*.deb
+*.flatpak
+*.flatpakref
+*.tar.gz
+*.tar.xz
+*.sha256
+
+# Generated GLib schemas
+gschemas.compiled
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+
+# Editor and IDE settings
+.vscode/
+.idea/
+.history/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+.directory
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/secrets/
+/local/
+/dist/
+
+# Development dependencies and caches
+node_modules/
+.cache/
+__pycache__/
+*.pyc
+
+# Test and coverage output
+/coverage/
+/test-results/
