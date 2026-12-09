@@ -1,0 +1,8 @@
+{
+    "uuid": "corner-clock@petris",
+    "name": "Corner Clock",
+    "description": "A hidden analog desktop clock revealed by hovering or clicking a corner wedge.",
+    "shell-version": ["51"],
+    "version": 1
+}
+
