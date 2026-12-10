@@ -2,7 +2,7 @@
 # Build and installation system
 # Author: Pettsko
 
-UUID := corner-clock@petris
+UUID := corner-clock@peterrisberg
 VERSION := 1.0.0
 DIST := dist
 PACKAGE := $(DIST)/$(UUID).shell-extension.zip

@@ -73,7 +73,7 @@ release page when available.
 Install it using:
 
 ```bash
-gnome-extensions install corner-clock@petris.shell-extension.zip
+gnome-extensions install corner-clock@peterrisberg.shell-extension.zip
 ```
 
 Log out and log back in.
@@ -81,7 +81,7 @@ Log out and log back in.
 Enable Corner Clock:
 
 ```bash
-gnome-extensions enable corner-clock@petris
+gnome-extensions enable corner-clock@peterrisberg
 ```
 
 ## Build from source
@@ -108,8 +108,8 @@ The installation package will be generated in `dist/`.
 ## Uninstallation
 
 ```bash
-gnome-extensions disable corner-clock@petris
-gnome-extensions uninstall corner-clock@petris
+gnome-extensions disable corner-clock@peterrisberg
+gnome-extensions uninstall corner-clock@peterrisberg
 ```
 
 ## Technology
@@ -147,15 +147,15 @@ version and relevant error messages when reporting bugs.
 ## License
 
 Corner Clock is licensed under the GNU General Public
-License v3.0 or later.
+License v3.0 or later (GPL-3.0-or-later).
 
 See [LICENSE](LICENSE) for details.
 
 ## Author
 
-Developed by **Pettsko**.
+Developed by **Peter Risberg (Pettsko)**.
 
-Copyright (C) 2026 Pettsko.
+Copyright (C) 2026 Peter Risberg.
 
 ---
 
