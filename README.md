@@ -159,7 +159,7 @@ See [LICENSE](LICENSE) for details.
 
 ## Author
 
-Developed by **Peter Risberg (Pettsko)**.
+Developed by **Peter Risberg (PetRis72)**.
 
 Copyright (C) 2026 Peter Risberg.
 
