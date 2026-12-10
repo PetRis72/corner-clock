@@ -33,6 +33,12 @@ to reveal the clock, or click it to keep the clock visible.
 
 ## Screenshots
 
+### Fullscreen
+
+![Fullscreen Clock](assets/screenshots/clock-fullscreen.png)
+
+The clocks placement on main desktop. 
+
 ### Hidden mode
 
 ![Hidden clock](assets/screenshots/clock-hidden.png)
