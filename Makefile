@@ -1,6 +1,8 @@
+
 # Corner Clock
 # Build and installation system
-# Author: Pettsko
+# Author: Peter Risberg (Pettsko)
+# SPDX-License-Identifier: GPL-3.0-or-later
 
 UUID := corner-clock@peterrisberg
 VERSION := 1.0.0
@@ -9,7 +11,7 @@ PACKAGE := $(DIST)/$(UUID).shell-extension.zip
 
 .DEFAULT_GOAL := help
 
-.PHONY: help build install enable disable uninstall release clean
+.PHONY: help build install enable disable uninstall rpm release clean
 
 help:
 	@echo "Corner Clock $(VERSION)"
@@ -20,7 +22,8 @@ help:
 	@echo "  make enable     Enable extension"
 	@echo "  make disable    Disable extension"
 	@echo "  make uninstall  Remove extension"
-	@echo "  make release    Build release and checksum"
+	@echo "  make rpm        Build RPM and source RPM"
+	@echo "  make release    Build ZIP release and checksum"
 	@echo "  make clean      Remove generated packages"
 
 build:
@@ -40,6 +43,9 @@ disable:
 
 uninstall:
 	gnome-extensions uninstall $(UUID)
+
+rpm:
+	./scripts/build-rpm.sh
 
 release: build
 	cd $(DIST) && sha256sum $(UUID).shell-extension.zip > SHA256SUMS
