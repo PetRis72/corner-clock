@@ -33,6 +33,10 @@ unnecessary clutter to your desktop.
 
 ## Screenshots
 
+### Full desktop view
+
+![Full desktop view](assets/screenshots/clock-fullscreen.png)
+
 ### Hidden clock
 
 ![Hidden clock](assets/screenshots/clock-hidden.png)
@@ -44,10 +48,6 @@ unnecessary clutter to your desktop.
 ### Pinned clock
 
 ![Pinned clock](assets/screenshots/clock-pinned.png)
-
-### Full desktop view
-
-![Full desktop view](assets/screenshots/clock-fullscreen.png)
 
 ## Compatibility
 
