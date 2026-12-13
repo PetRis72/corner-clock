@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 UUID := corner-clock@peterrisberg
-VERSION := 1.0.0
+VERSION := 1.0.1
 DIST := dist
 PACKAGE := $(DIST)/$(UUID).shell-extension.zip
 
