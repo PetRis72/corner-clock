@@ -31,7 +31,7 @@ export default class CornerClock extends Extension {
             opacity: 0,
         });
 
-        this._clock.connect('repaint', area => {
+        this._clockRepaintId = this._clock.connect('repaint', area => {
             this._drawClock(area);
         });
 
@@ -43,18 +43,18 @@ export default class CornerClock extends Extension {
             track_hover: true,
         });
 
-        this._wedge.connect('repaint', area => {
+        this._wedgeRepaintId = this._wedge.connect('repaint', area => {
             this._drawWedge(area);
         });
 
         // Hover to reveal
-        this._wedge.connect('enter-event', () => {
+        this._wedgeEnterId = this._wedge.connect('enter-event', () => {
             this._showClock();
             return Clutter.EVENT_PROPAGATE;
         });
 
         // Leave to hide
-        this._wedge.connect('leave-event', () => {
+        this._wedgeLeaveId = this._wedge.connect('leave-event', () => {
             if (!this._pinned)
                 this._hideClock();
 
@@ -62,7 +62,7 @@ export default class CornerClock extends Extension {
         });
 
         // Click to pin or hide
-        this._wedge.connect('button-press-event', () => {
+        this._wedgeButtonId = this._wedge.connect('button-press-event', () => {
             this._pinned = !this._pinned;
 
             if (this._pinned)
@@ -328,12 +328,37 @@ export default class CornerClock extends Extension {
         }
 
         if (this._clock) {
+            if (this._clockRepaintId) {
+                this._clock.disconnect(this._clockRepaintId);
+                this._clockRepaintId = null;
+            }
+
             Main.layoutManager.removeChrome(this._clock);
             this._clock.destroy();
             this._clock = null;
         }
 
         if (this._wedge) {
+            if (this._wedgeRepaintId) {
+                this._wedge.disconnect(this._wedgeRepaintId);
+                this._wedgeRepaintId = null;
+            }
+
+            if (this._wedgeEnterId) {
+                this._wedge.disconnect(this._wedgeEnterId);
+                this._wedgeEnterId = null;
+            }
+
+            if (this._wedgeLeaveId) {
+                this._wedge.disconnect(this._wedgeLeaveId);
+                this._wedgeLeaveId = null;
+            }
+
+            if (this._wedgeButtonId) {
+                this._wedge.disconnect(this._wedgeButtonId);
+                this._wedgeButtonId = null;
+            }
+
             Main.layoutManager.removeChrome(this._wedge);
             this._wedge.destroy();
             this._wedge = null;

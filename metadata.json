@@ -1,9 +1,8 @@
 {
-    "uuid": "corner-clock@peterrisberg",
+    "uuid": "corner-clock@petris72",
     "name": "Corner Clock",
     "description": "A hidden analog desktop clock revealed by hovering or clicking a corner wedge.",
     "shell-version": ["49", "50", "51"],
     "url": "https://github.com/PetRis72/corner-clock",
-    "version": 2,
-    "version-name": "1.0.1"
+    "version-name": "1.0.2"
 }

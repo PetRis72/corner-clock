@@ -1,60 +1,29 @@
-# Corner Clock
-# Build and release artifacts
+# Build artifacts
 /dist/
 /build/
-/out/
-/release/
-/releases/
-
-# Generated installation packages
 *.zip
 *.rpm
 *.deb
-*.flatpak
-*.flatpakref
-*.tar.gz
-*.tar.xz
-*.sha256
+SHA256SUMS
 
-# Generated GLib schemas
-gschemas.compiled
+# Python and virtual environments
+/venv/
+/.venv/
+__pycache__/
+*.pyc
 
-# Temporary files
-*.tmp
-*.temp
-*.bak
+# IDE and editor files
+/.idea/
+/.vscode/
 *.swp
 *.swo
 *~
-*.log
 
-# Editor and IDE settings
-.vscode/
-.idea/
-.history/
-*.code-workspace
+# Temporary files
+*.tmp
+*.bak
+*.log
 
 # Operating system files
 .DS_Store
 Thumbs.db
-.directory
-
-# Local configuration and secrets
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-/secrets/
-/local/
-/dist/
-
-# Development dependencies and caches
-node_modules/
-.cache/
-__pycache__/
-*.pyc
-
-# Test and coverage output
-/coverage/
-/test-results/
