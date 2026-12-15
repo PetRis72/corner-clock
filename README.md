@@ -1,10 +1,11 @@
+
 # Corner Clock
 
 ![Corner Clock](assets/cover.png)
 
 **Time when you need it. Hidden when you don't.**
 
-![Version](https://img.shields.io/badge/version-1.0.1-blue)
+![Version](https://img.shields.io/badge/version-1.0.2-blue)
 ![GNOME Shell](https://img.shields.io/badge/GNOME_Shell-49%20%7C%2050%20%7C%2051-blue)
 ![Wayland](https://img.shields.io/badge/Wayland-supported-green)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)
@@ -51,9 +52,10 @@ unnecessary clutter to your desktop.
 
 ## Compatibility
 
-Corner Clock v1.0.1 supports GNOME Shell versions 49, 50 and 51.
+Corner Clock supports GNOME Shell versions 49, 50 and 51.
 
-The extension has been successfully run in the following environments:
+Previous releases have been successfully run in the following
+environments:
 
 | Distribution | GNOME Shell | Display protocol |
 |--------------|-------------|------------------|
@@ -71,6 +73,15 @@ a supported Ubuntu release.
 
 ## Installation
 
+### GNOME Extensions
+
+Publication on GNOME Extensions is planned.
+
+https://extensions.gnome.org/
+
+Until the extension is available through GNOME Extensions, use
+GitHub Releases or install directly from source.
+
 ### Install from GitHub Releases
 
 Download the latest release from:
@@ -79,12 +90,12 @@ https://github.com/PetRis72/corner-clock/releases/latest
 
 Download the following file:
 
-`corner-clock@peterrisberg.shell-extension.zip`
+`corner-clock@petris72.shell-extension.zip`
 
 Install the extension:
 
 ```bash
-gnome-extensions install --force corner-clock@peterrisberg.shell-extension.zip
+gnome-extensions install --force corner-clock@petris72.shell-extension.zip
 ```
 
 Log out and log back in.
@@ -92,11 +103,20 @@ Log out and log back in.
 Enable Corner Clock:
 
 ```bash
-gnome-extensions enable corner-clock@peterrisberg
+gnome-extensions enable corner-clock@petris72
 ```
 
 Corner Clock can also be enabled or disabled using the GNOME
 Extensions application.
+
+### Upgrading from earlier releases
+
+Starting with version 1.0.2, Corner Clock uses a new extension UUID:
+
+`corner-clock@petris72`
+
+Users of earlier releases must remove the previous extension before
+installing version 1.0.2.
 
 ### Install from source
 
@@ -119,28 +139,6 @@ Log out and log back in, then enable the extension:
 make enable
 ```
 
-### Fedora RPM installation
-
-Native RPM packaging is available in the source repository.
-
-To build the RPM and source RPM:
-
-```bash
-sudo dnf install git make rpm-build python3
-make rpm
-```
-
-Install the generated binary RPM from the `dist` directory:
-
-```bash
-sudo dnf install ./dist/corner-clock-1.0.1-1.fc*.noarch.rpm
-```
-
-Remove any existing user-local installation before installing the
-system-wide RPM to avoid duplicate extension installations.
-
-Log out and log back in, then enable Corner Clock.
-
 ## Usage
 
 - Move the mouse pointer over the bottom-right corner indicator
@@ -159,11 +157,8 @@ Log out and log back in, then enable Corner Clock.
 | `make enable` | Enable Corner Clock |
 | `make disable` | Disable Corner Clock |
 | `make uninstall` | Remove the local extension |
-| `make rpm` | Build RPM and source RPM packages |
 | `make release` | Build the ZIP and SHA256 checksum |
 | `make clean` | Remove generated build artifacts |
-
-RPM builds use the corresponding Git release tag as their source.
 
 ## Package verification
 
@@ -177,60 +172,28 @@ sha256sum -c SHA256SUMS
 
 ## Uninstallation
 
-For a user-local installation:
+Disable and uninstall Corner Clock:
 
 ```bash
-gnome-extensions disable corner-clock@peterrisberg
-gnome-extensions uninstall corner-clock@peterrisberg
+gnome-extensions disable corner-clock@petris72
+gnome-extensions uninstall corner-clock@petris72
 ```
 
-For an RPM installation:
+The extension can also be removed using the GNOME Extensions
+application.
 
-```bash
-gnome-extensions disable corner-clock@peterrisberg
-sudo dnf remove corner-clock
-```
+## Distribution
 
-## Distribution roadmap
+Corner Clock is distributed as a native GNOME Shell extension.
 
-The long-term goal is to make Corner Clock available through
-native Linux package managers and official distribution repositories.
+The project uses a single extension ZIP package for distribution
+through GitHub Releases and GNOME Extensions, once approved.
 
-Planned installation methods include:
-
-### Fedora
-
-```bash
-sudo dnf install corner-clock
-```
-
-### Debian and Ubuntu
-
-```bash
-sudo apt install corner-clock
-```
-
-### Arch Linux
-
-```bash
-sudo pacman -S corner-clock
-```
-
-### openSUSE
-
-```bash
-sudo zypper install corner-clock
-```
-
-These repository-based installation methods are planned and are not
-currently available through the official distribution repositories.
+Distribution is independent of the underlying Linux distribution,
+provided that a compatible GNOME Shell version is installed.
 
 ## Development roadmap
 
-- Official Fedora repository inclusion.
-- Debian and Ubuntu package support.
-- Arch Linux package support.
-- openSUSE package support.
 - GNOME Extensions publication.
 - Additional GNOME Shell compatibility.
 - Configurable clock position and appearance.

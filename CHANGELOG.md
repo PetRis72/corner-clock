@@ -1,8 +1,44 @@
+
 # Changelog
 
 All notable changes to Corner Clock will be documented in this file.
 
 This project follows Semantic Versioning.
+
+## [1.0.2] - 2026-12-15
+
+### Changed
+
+- Changed the extension UUID to `corner-clock@petris72`.
+- Unified extension packaging for GitHub Releases and GNOME Extensions.
+- Simplified the Makefile build system.
+- Updated installation and distribution documentation.
+- Refocused distribution on native GNOME Shell extension packages.
+
+### Fixed
+
+- Explicitly disconnect all extension signal handlers during deactivation.
+- Improved compliance with GNOME Shell Extensions Review Guidelines.
+
+### Removed
+
+- Manually assigned extension version metadata.
+- Native RPM and source RPM packaging.
+- Distribution-specific packaging files.
+- Separate RPM build scripts.
+- Distribution-specific package manager installation instructions.
+- Distribution-specific packaging roadmap.
+
+### Compatibility
+
+- GNOME Shell 49, 50 and 51.
+
+### Migration
+
+- The extension UUID has changed from `corner-clock@peterrisberg`
+  to `corner-clock@petris72`.
+- Previous installations must be removed before installing
+  version 1.0.2.
 
 ## [1.0.1] - 2026-12-13
 
@@ -61,3 +97,4 @@ This project follows Semantic Versioning.
 - No graphical preferences window.
 - Older GNOME Shell versions have not been tested.
 - Native RPM and DEB packages are not yet available.
+
