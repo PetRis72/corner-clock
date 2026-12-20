@@ -1,6 +1,6 @@
 # Corner Clock
 # Build and installation system
-# Author: Peter Risberg (Pettsko)
+# Author: Peter Risberg (PetRis72)
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 UUID := corner-clock@petris72
